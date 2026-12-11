@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Recreogo Placement Fees</title>
+<meta name="claude:search" content="A partner proposal page explaining how a booking platform is paid for placing an insurance protection module in its checkout: a fee per 1,000 qualified renders and a one-time setup fee per operator. It covers what counts, a phased operator rollout, a live earnings forecast with 1, 3 and 7-year totals, payment terms and integration additions. Dark teal hero, single reading column, tables of terms.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600;112,800&family=Public+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f4f7f8;--surface:#fff;--sunk:#e8eff1;--line:#cfdbdf;--ink:#172d32;--ink-2:#3c5156;--ink-3:#5f7277;--accent:#00869b;--accent-ink:#005367;--accent-soft:#d9eef1;--band:#172d32;--band-ink:#edf3f5;--band-2:#8fc9d2;--band-3:#c5d8dd;--display:"Archivo","Arial Black",Arial,sans-serif;--body:"Public Sans",Arial,Helvetica,sans-serif;--r:10px;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1e22;--surface:#172a2f;--sunk:#12242a;--line:#2c454c;--ink:#edf3f5;--ink-2:#bdcdd2;--ink-3:#93a8ad;--accent:#4fb8c8;--accent-ink:#8fc9d2;--accent-soft:#18414a;--band:#0a1518;--band-3:#b8ccd1;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1e22;--surface:#172a2f;--sunk:#12242a;--line:#2c454c;--ink:#edf3f5;--ink-2:#bdcdd2;--ink-3:#93a8ad;--accent:#4fb8c8;--accent-ink:#8fc9d2;--accent-soft:#18414a;--band:#0a1518;--band-3:#b8ccd1;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--band)}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-stretch:112%;text-wrap:balance;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(1.9rem,4.6vw,2.8rem);font-weight:800;line-height:1.08}
+h2{font-size:clamp(1.3rem,2.6vw,1.6rem);font-weight:800;line-height:1.15}
+h3{font-size:1rem;font-weight:600}
+p{margin:0}
+.kick{font-size:.85rem;font-weight:700;color:var(--ink-3)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head><body>
+
+<style>
+.hero{background:var(--band);color:var(--band-ink);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.6rem);padding-bottom:2.6rem}
+.hero .kick{color:var(--band-2)}
+.hero h1{margin-top:12px}
+.hero .lede{margin-top:14px;font-size:1.08rem;color:var(--band-3);max-width:62ch}
+.fees{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
+.fee{border:1px solid rgba(143,201,210,.35);border-radius:var(--r);padding:18px 20px}
+.fee .k{font-size:.85rem;font-weight:700;color:var(--band-2)}
+.fee b{display:block;font-family:var(--display);font-stretch:112%;font-size:2.2rem;font-weight:800;margin-top:6px;font-variant-numeric:tabular-nums}
+.fee span{display:block;font-size:.92rem;color:var(--band-3);margin-top:2px}
+@media (max-width:720px){.fees{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <span class="kick">vQuip × Recreogo · Partner proposal · December 2026</span>
+    <h1>How Recreogo earns with vQuip protection</h1>
+    <p class="lede">Recreogo is paid for placing vQuip's protection module in its booking flow. Two simple fees, counted on completed bookings, paid quarterly. Recreogo decides where the module sits; vQuip handles everything about the insurance.</p>
+    <div class="fees">
+      <div class="fee"><span class="k">Placement fee</span><b>$100</b><span>per 1,000 qualified renders of the vQuip module</span></div>
+      <div class="fee"><span class="k">Setup fee</span><b>$50</b><span>one time, for each operator that goes live and qualifies</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+main{display:grid;gap:44px;padding-block:44px 56px}
+section{display:grid;gap:14px}
+section>p{color:var(--ink-2);max-width:66ch}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:6px 20px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.steps li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;display:grid;gap:6px;align-content:start}
+.steps .n{font-weight:700;font-size:.85rem;color:var(--accent-ink)}
+.steps p{font-size:.92rem;color:var(--ink-2)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.95rem;align-items:baseline}
+.row:last-child{border-bottom:0}
+.row b{font-weight:700;text-align:right}
+.yes{color:var(--accent-ink)}.no{color:var(--ink-3)}
+.note{font-size:.85rem;color:var(--ink-3);max-width:70ch}
+@media (max-width:720px){.steps{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:460px){.row{grid-template-columns:minmax(0,1fr)}.row b{text-align:left}}
+</style>
+<main class="wrap">
+
+  <section>
+    <span class="kick">Why it works this way</span>
+    <h2>A placement fee keeps Recreogo a technology partner</h2>
+    <p>Insurance regulation keeps a booking platform's pay away from anything tied to an insurance purchase, so Recreogo is paid for the space in its booking flow where vQuip's module renders. Your pay never depends on whether a guest buys, and the rate never moves with premium or trip price.</p>
+  </section>
+
+  <section>
+    <span class="kick">How it works</span>
+    <h2>Three steps from booking to payment</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><h3>Module renders</h3><p>A guest books an eligible rental at an enabled operator, and vQuip's module renders a quote in the booking flow.</p></li>
+      <li><span class="n">2</span><h3>Booking completes</h3><p>When the guest completes the booking, that render counts as one qualified render, whether the guest adds protection or not.</p></li>
+      <li><span class="n">3</span><h3>Recreogo is paid</h3><p>Each quarter, qualified renders are totaled and paid at $100 per 1,000, plus any setup fees earned.</p></li>
+    </ol>
+  </section>
+
+  <section>
+    <span class="kick">What counts</span>
+    <h2>A qualified render, defined</h2>
+    <p>A render of the vQuip module on a booking the guest completes, at an operator that has switched protection on, for an approved activity.</p>
+    <div class="card">
+      <div class="row"><span>Booking completed, guest adds protection</span><b class="yes">Counts</b></div>
+      <div class="row"><span>Booking completed, guest declines protection</span><b class="yes">Counts</b></div>
+      <div class="row"><span>Booking completed, then cancelled later</span><b class="yes">Counts</b></div>
+      <div class="row"><span>Guest abandons the cart before completing</span><b class="no">Doesn't count</b></div>
+      <div class="row"><span>Rental vQuip doesn't cover, or a mixed cart (the module doesn't render)</span><b class="no">Doesn't count</b></div>
+      <div class="row"><span>Staff, manual and test bookings</span><b class="no">Not counted at launch</b></div>
+    </div>
+    <p class="note">One completed booking counts once, even if the module rendered more than once in that journey.</p>
+  </section>
+
+<style>
+.phases{display:grid;gap:10px}
+.ph{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.ph .dot{width:34px;height:34px;border-radius:50%;background:var(--accent-soft);color:var(--accent-ink);font-weight:700;display:grid;place-items:center}
+.ph p{font-size:.93rem;color:var(--ink-2)}
+</style>
+  <section>
+    <span class="kick">Rollout</span>
+    <h2>Start with the operators we share</h2>
+    <p>Launch is targeted for Q1 2027, timed with Recreogo's platform release. We'd roll out in phases so each one builds proof for the next.</p>
+    <div class="phases">
+      <div class="ph"><span class="dot">1</span><div><h3>Shared vQuip and Recreogo operators</h3><p>Protection switched on at launch for the 50 operators we already share, who know vQuip. The 25 marine operators among them go first, and their results become the proof points for everyone else.</p></div></div>
+      <div class="ph"><span class="dot">2</span><div><h3>Other watersports operators</h3><p>Opened to Recreogo's remaining marine and watersports operators, with joint education webinars for Q&amp;A.</p></div></div>
+      <div class="ph"><span class="dot">3</span><div><h3>Powersports operators</h3><p>Land powersports rentals follow once the first phases are running smoothly.</p></div></div>
+    </div>
+    <p class="note">Every operator keeps control: protection can be switched on or off at the operator level.</p>
+  </section>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:16px}
+.ctl{display:grid;gap:6px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.ctl:last-of-type{border-bottom:0}
+.ctl label{display:flex;justify-content:space-between;gap:10px;font-size:.92rem;font-weight:500}
+.ctl output{font-weight:700;color:var(--accent-ink);font-variant-numeric:tabular-nums}
+.ctl .hint{font-size:.8rem;color:var(--ink-3)}
+input[type=range]{width:100%;accent-color:var(--accent);min-height:44px}
+input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.outs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-content:start}
+.out{background:var(--sunk);border-radius:8px;padding:14px}
+.out b{display:block;font-family:var(--display);font-stretch:112%;font-size:1.5rem;font-weight:800;font-variant-numeric:tabular-nums;color:var(--accent-ink)}
+.out span{font-size:.8rem;color:var(--ink-3)}
+.split{grid-column:1/-1;display:grid;gap:4px;font-size:.88rem;color:var(--ink-2);padding:4px 2px}
+.tbrow{display:grid;grid-template-columns:minmax(0,1fr) 7.5em;gap:10px;align-items:center}
+.tbrow input[type=number]{font:inherit;font-size:16px;font-weight:700;color:var(--accent-ink);background:var(--sunk);border:1px solid var(--line);border-radius:6px;padding:8px 10px;min-height:44px;width:100%;font-variant-numeric:tabular-nums}
+.tbrow input[type=number]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.resetbtn{font:inherit;font-size:.85rem;background:none;border:1px solid var(--line);color:var(--ink-2);border-radius:6px;padding:8px 12px;cursor:pointer;justify-self:start;min-height:44px;margin-bottom:12px}
+.resetbtn:hover,.resetbtn:focus-visible{border-color:var(--accent);color:var(--ink);outline:none}
+.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{padding:11px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-weight:700;font-size:.8rem;color:var(--ink-3);background:var(--sunk)}
+tr:last-child td{border-bottom:0}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:720px){.calc{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:460px){.outs{grid-template-columns:minmax(0,1fr)}}
+</style>
+  <section id="forecast">
+    <span class="kick">Forecast</span>
+    <h2>What Recreogo could earn</h2>
+    <p>Move the inputs to match Recreogo's network, or type an exact booking total. One high-volume operator can carry most of the bookings, so set the total for the whole network rather than an average. Totals include the placement fee on every completed online booking at enabled operators, plus a $50 setup fee for each operator that qualifies.</p>
+    <div class="calc">
+      <div class="card">
+        <div class="ctl">
+          <label for="ops">Operators with protection on <output id="opsO">25</output></label>
+          <input type="range" id="ops" min="5" max="300" step="5" value="25">
+          <span class="hint">Starting value: the 25 marine operators vQuip and Recreogo already share. Operators drive the setup fee; bookings drive the placement fee.</span>
+        </div>
+        <div class="ctl">
+          <label for="tb">Total completed online bookings a year</label>
+          <div class="tbrow"><input type="range" id="tbS" min="0" max="100" step="1" aria-label="Total completed online bookings a year, slider"><input type="number" id="tb" min="500" max="1000000" step="500" value="8125" inputmode="numeric" aria-label="Total completed online bookings a year"></div>
+          <span class="hint" id="tbHint"></span>
+        </div>
+        <div class="ctl">
+          <label for="add">Operators added each year <output id="addO">10</output></label>
+          <input type="range" id="add" min="0" max="100" step="1" value="10">
+          <span class="hint">New operators earn a setup fee once they qualify, and add bookings at the network's current average per operator.</span>
+        </div>
+        <button class="resetbtn" id="reset" type="button">Reset to starting values</button>
+      </div>
+      <div class="outs">
+        <div class="out"><b id="y1">$0</b><span>Year 1</span></div>
+        <div class="out"><b id="y3">$0</b><span>3 years</span></div>
+        <div class="out"><b id="y7">$0</b><span>7 years</span></div>
+        <div class="split" id="split"></div>
+      </div>
+    </div>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Total online bookings a year</th><th class="r">Year 1</th><th class="r">3 years</th><th class="r">7 years</th></tr></thead>
+        <tbody id="tbl"></tbody>
+      </table>
+    </div>
+    <p class="note" id="tblNote"></p>
+    <p class="note">Forecast for discussion only, not a commitment. It assumes every enabled operator qualifies for the setup fee in its first year and that bookings stay flat apart from operators added. Actual earnings follow the qualified renders counted each quarter.</p>
+  </section>
+
+  <section>
+    <span class="kick">Setup fee</span>
+    <h2>$50 for each operator that goes live</h2>
+    <p>Paid once per operator for setup, mapping and testing, after the operator meets all of these:</p>
+    <div class="card">
+      <div class="row"><span>Operator has switched vQuip protection on</span><b class="yes">Required</b></div>
+      <div class="row"><span>Its rentals are mapped to vQuip's eligible activities</span><b class="yes">Required</b></div>
+      <div class="row"><span>First 90 days live completed</span><b class="yes">Required</b></div>
+      <div class="row"><span>Qualified renders in those 90 days</span><b class="yes">100 minimum</b></div>
+      <div class="row"><span>Normal seasonal downtime</span><b class="no">Fine</b></div>
+      <div class="row"><span>Switching protection off and on repeatedly</span><b class="no">Not eligible</b></div>
+    </div>
+    <p class="note">An operator that qualifies mid-quarter is paid in that quarter's statement; one still inside its first 90 days rolls to the next.</p>
+  </section>
+
+  <section>
+    <span class="kick">Payment and terms</span>
+    <h2>Quarterly payments, shared numbers</h2>
+    <div class="card">
+      <div class="row"><span>Payment schedule</span><b>Quarterly, 30 days after quarter end</b></div>
+      <div class="row"><span>Statement</span><b>Placement and setup fees listed separately</b></div>
+      <div class="row"><span>Payment minimum</span><b>$1,000; smaller balances roll forward</b></div>
+      <div class="row"><span>Reporting</span><b>Live renders and bookings in the vQuip embedded dashboard</b></div>
+      <div class="row"><span>Rate review</span><b>Every six months, open to either side</b></div>
+      <div class="row"><span>Term</span><b>One year</b></div>
+      <div class="row"><span>Early exit</span><b>90 days' notice, with a documented financial reason</b></div>
+      <div class="row"><span>After any exit</span><b>Fees earned are paid; policies sold stay in force and claims are handled</b></div>
+    </div>
+    <p class="note">The rate is reviewed on render volume and quality only.</p>
+  </section>
+
+<style>
+.contact{background:var(--accent-soft);border-radius:var(--r);padding:20px 22px;display:grid;gap:8px}
+.contact p{color:var(--ink-2)}
+.contact .sel{font-weight:700;color:var(--accent-ink);user-select:all;word-break:break-all}
+.contact a{color:var(--accent-ink);min-height:44px;display:inline-flex;align-items:center}
+.next{margin:0;padding-left:1.2em;display:grid;gap:6px;color:var(--ink-2)}
+footer{border-top:1px solid var(--line);padding-block:22px 40px;font-size:.82rem;color:var(--ink-3)}
+</style>
+  <section>
+    <span class="kick">Next steps</span>
+    <h2>From proposal to launch</h2>
+    <ol class="next">
+      <li>Recreogo reviews these rates and terms; they go into Exhibit A of the updated agreement.</li>
+      <li>Recreogo shares its operator list by activity type, so we can firm up the forecast together.</li>
+      <li>Technical working session with the Recreogo development team on the module embed and booking status.</li>
+      <li>Sign the agreement, confirm the phase one operators and schedule the first operator webinar.</li>
+    </ol>
+    <div class="contact">
+      <h3>Questions or ready to talk terms?</h3>
+      <p>Brannon Barry, Director of Partnerships, vQuip</p>
+      <span class="sel">brannon@vquip.com</span>
+      <a href="https://meetings.hubspot.com/brannon-barry/brannons-meeting-link" target="_blank" rel="noopener">Book a time with Brannon</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Proposal for discussion. Rates and terms are final only when set out in a signed agreement between Bluefields, Inc. and Recreogo. vQuip is the outdoor and adventure brand of Bluefields Specialty Insurance.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const RATE = 0.10, SETUP = 50, LO = 1000, HI = 500000;
+  const D = {ops:25, tb:8125, add:10};
+  const $ = id => document.getElementById(id);
+  const money = n => '$' + Math.round(n).toLocaleString('en-US');
+  const num = n => Math.round(n).toLocaleString('en-US');
+  const toS = v => Math.round(100 * Math.log(Math.min(Math.max(v, LO), HI) / LO) / Math.log(HI / LO));
+  const fromS = s => { const v = LO * Math.pow(HI / LO, s / 100); return v < 20000 ? Math.round(v / 250) * 250 : Math.round(v / 1000) * 1000; };
+  function years(ops, tb, add, n){
+    const per = tb / ops; let place = 0, setup = 0; const out = [];
+    for (let y = 1; y <= n; y++){
+      place += (tb + per * add * (y - 1)) * RATE;
+      setup += (y === 1 ? ops : add) * SETUP;
+      out.push({place, setup, total: place + setup});
+    }
+    return out;
+  }
+  function draw(){
+    const ops = +$('ops').value, add = +$('add').value;
+    let tb = Math.max(500, +$('tb').value || 0);
+    $('opsO').textContent = ops; $('addO').textContent = add;
+    $('tbHint').textContent = 'About ' + num(tb / ops) + ' bookings per operator on average. Starting value is a vQuip estimate (25 operators at 325 each); Recreogo\'s own figure will be more accurate.';
+    const r = years(ops, tb, add, 7);
+    $('y1').textContent = money(r[0].total);
+    $('y3').textContent = money(r[2].total);
+    $('y7').textContent = money(r[6].total);
+    $('split').textContent = '';
+    ['Over 7 years: ' + money(r[6].place) + ' in placement fees and ' + money(r[6].setup) + ' in setup fees.',
+     'Every 10,000 completed online bookings earns Recreogo $1,000 in placement fees.'
+    ].forEach(t => { const el = document.createElement('span'); el.textContent = t; $('split').appendChild(el); });
+    $('tbl').innerHTML = [10000, 25000, 50000, 100000, 250000].map(v => {
+      const x = years(ops, v, add, 7);
+      return '<tr><td>' + num(v) + '</td><td class="r">' + money(x[0].total) + '</td><td class="r">' + money(x[2].total) + '</td><td class="r">' + money(x[6].total) + '</td></tr>';
+    }).join('');
+    $('tblNote').textContent = 'With ' + ops + ' operators live at launch and ' + add + ' added each year.';
+  }
+  $('tbS').addEventListener('input', () => { $('tb').value = fromS(+$('tbS').value); draw(); });
+  $('tb').addEventListener('input', () => { $('tbS').value = toS(+$('tb').value || LO); draw(); });
+  ['ops','add'].forEach(id => $(id).addEventListener('input', draw));
+  $('reset').addEventListener('click', () => { $('ops').value = D.ops; $('add').value = D.add; $('tb').value = D.tb; $('tbS').value = toS(D.tb); draw(); });
+  $('tbS').value = toS(D.tb);
+  draw();
+}
+</script>
+</body></html>
